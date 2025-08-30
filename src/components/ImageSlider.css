@@ -1,0 +1,177 @@
+.ImageSlider {
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+  overflow: hidden;
+
+}
+
+.Images {
+    height: 500px;
+    height: 500px;
+    justify-content: center;
+    align-items: center;
+      gap: 1rem;
+
+}
+
+.middleImage {
+    height: 350px;
+    /* height: 250px; */
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0px 0px 30px 1px;
+      width: 60%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  z-index: 2;
+
+}
+
+.rightImage {
+    height: 230px;
+    width: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transform: translateX(-40px);
+    z-index: -9;
+    filter: blur(3px) saturate(1);
+    gap: 10px;
+}
+
+.leftImage {
+    height: 230px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transform: translateX(-40px);
+    z-index: -9;
+    filter: blur(3px) saturate(0.5);
+
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    transform: translateY(-40px);
+      gap: 1rem;
+
+
+}
+
+.rightButton {
+    transform: scale(-1);
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 100%;
+    font-size: 20px;
+    display: flex;
+    justify-content: 20px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.leftButton {
+
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 100%;
+    font-size: 20px;
+    display: flex;
+    justify-content: 20px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.dots {
+    height: 5px;
+    width: 5px;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+
+.dots.active {
+    height: 5px;
+    width: 5px;
+    background-color: black;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+
+.dots.passive {
+    height: 5px;
+    width: 5px;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+
+.dotsPlace {
+    display: flex;
+    gap: 10px;
+}
+
+
+
+
+@media (max-width: 1024px) {
+  .middleImage {
+    width: 70%;
+  }
+  .leftImage,
+  .rightImage {
+    width: 20%;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+  .Images {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .middleImage {
+    width: 80%;
+  }
+  .leftImage,
+  .rightImage {
+    width: 60%;
+    opacity: 0.5;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 480px) {
+  .middleImage {
+    width: 90%;
+  }
+  .leftImage,
+  .rightImage {
+    display: none; /* hide side images for very small screens */
+  }
+  .buttons {
+    gap: 0.5rem;
+  }
+  .leftButton,
+  .rightButton {
+    font-size: 1.2rem;
+    padding: 8px 10px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
